@@ -1,0 +1,4 @@
+# the release's files are attached to the GitHub release, not kept here
+release/
+*.7z
+*.zip

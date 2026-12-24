@@ -1,0 +1,22 @@
+﻿THIRD-PARTY AUDIO
+
+MP_A_Male_Breath.upk (breathing of the male characters). Every recording was cut into single breaths, faded at the ends and levelled.
+
+Standing still (Breath_Soft_Long)
+  "Long single breath through nose (male) 01.wav" by thomasXkiteXforXlife
+  https://freesound.org/people/thomasXkiteXforXlife/sounds/410864/
+  Creative Commons 0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+
+Walking (Breath_Soft_Short)
+  "Heavy Breathing Loop - Male Running & Sprinting Sound Effect" by TommasoMotteran
+  https://freesound.org/people/TommasoMotteran/sounds/883071/
+  Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+  (attribution required: this entry must be kept with the mod)
+
+Running (Breath_Medium_Long)
+  "Man breathing regularly then faster" by exe2be
+  https://freesound.org/people/exe2be/sounds/512741/
+  Creative Commons 0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+
+Sprinting (Breath_Medium_Short)
+  Mirror's Edge Catalyst, Electronic Arts / DICE. Used with permission.

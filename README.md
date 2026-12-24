@@ -1,0 +1,133 @@
+<p align="center"><img src="docs/redline.png" alt="Mirror's Edge Redline"></p>
+
+# Mirror's Edge Redline
+
+Online multiplayer for **Mirror's Edge** (PC, 2009), inside the game's own menus. Create a lobby or join one, up to 16
+players, and play.
+
+**[Download the latest version](../../releases/latest)**
+
+<p align="center"><img src="docs/race.jpg" alt="A race: another runner ahead as a red silhouette, the runners' progress on the left and the time on the right"></p>
+
+## Maps
+
+For now there is one map: the **training area**, for every mode but the race. More maps will come.
+
+Races are run on the campaign's own chapters.
+
+## Game modes
+
+### Pursuit
+Runners against cops. The runners pick up the bag, pass it to each other and take it to the stash point, where a helicopter
+waits for them, but not for long. The cops, better armed, have to stop whoever carries the bag and search it. Each bag
+delivered or searched is a point for the team, and the first team to the goal wins. If the time runs out, the team ahead
+wins; if they are tied, the next bag decides.
+
+### Conquest
+Runners against cops. Stand in a point to capture it, the faster the more of you there are. Each team starts with its
+tickets: they drain while the other team holds most of the points, and every respawn costs one. A team out of tickets loses.
+
+### Team Deathmatch
+Runners against cops. Every elimination is a point for your team. The first team to the goal wins, or the one with more
+points when the time runs out. You choose your character and your weapons each time you deploy.
+
+### Free For All
+The same without teams: every player against every other, and the first one to the goal wins.
+
+### Tag
+One player is it and has to tag another, with a touch or a hit, to pass it on. Everyone who is not it scores every second,
+and faster the closer they stay to the one who is. If you fall, you lose points and you are it. The last seconds score
+double, and the most points win the round.
+
+### Hide and Seek
+The hiders have a few seconds to hide while the seekers wait with a black screen. Once hidden, you have to stay in your spot:
+leave it and the seekers see where you are. Whoever is found, or falls, seeks too. The hiders win if one of them is still
+hidden when the time runs out.
+
+### Race
+The whole campaign or a single chapter, against other runners. Everybody runs in their own world and sees the others as
+silhouettes, with the usual speedrun timing and everyone's progress on the left of the screen. The race goes on for a while
+after the first one finishes, and the others can be watched live.
+
+### Free Roam
+No goal and no rounds. Save your own point, go back to it whenever you want, and practise or play around with your friends.
+The host chooses whether hits do nothing, push or hurt.
+
+The owner of the lobby can change the rules of each mode: goals, times, damage, respawns and more.
+
+## What else is in it
+
+- 20 characters, 9 runners and 11 cops, among them Faith, Celeste, Jacknife, Ropeburn, Kate and Miller. Some are unlocked
+  by playing, and Faith can change her clothes.
+- Takedowns, disarms, and team mates you can revive.
+- Levels, ribbons, badges and a profile with your statistics.
+- A waiting room with chat, map rotation, passwords and admins, and a spectator mode with first person, third person and
+  free cameras.
+- No ports to open. If the host leaves, the match goes on with another one.
+- 10 languages: English, Spanish, French, German, Italian, Portuguese, Polish, Czech, Hungarian and Russian.
+- The campaign, the time trials and the speedruns stay as the original game.
+
+| | |
+| --- | --- |
+| ![Lobby browser](docs/lobbies.jpg) | ![Choosing a character](docs/characters.jpg) |
+| ![Badges](docs/badges.jpg) | ![Player profile](docs/profile.jpg) |
+
+## What you need
+
+- Mirror's Edge for PC from Steam, the EA App or GOG. The old DVD version does not work.
+- About 1.3 GB of free disk space.
+- A MedgeNet account. The game asks for it the first time and you can create it there. It is not an EA account.
+
+## Install
+
+1. Close the game.
+2. Download the `.7z` file from [Releases](../../releases/latest) and open it with [7-Zip](https://www.7-zip.org/).
+3. Copy the folders `Binaries` and `TdGame` into the game's folder, the one that already has a `Binaries` and a `TdGame`
+   (on Steam: right click the game > Manage > Browse local files). If Windows asks, say yes.
+4. Start the game as always.
+
+## Play
+
+In the main menu, under **MULTIPLAYER**, choose **SEARCH LOBBY**. Join a lobby or create your own. When everybody is
+ready, the match starts.
+
+Everybody in a lobby needs the same version of the mod. When a new one comes out, update before you play.
+
+## Good to know
+
+- **MedgeNet launcher:** do not open it at the same time. This mod already includes what it needs from it.
+- **Mirror's Edge Tweaks:** they work together. Leave its "Skip Online Check" setting off: with it on, the game never
+  connects.
+- **Console commands and cheats** do not work in multiplayer. If you used commands that change the game before opening the
+  lobbies, restart the game to play online.
+
+## If something goes wrong
+
+- **No SEARCH LOBBY in the menu:** check that `MEMultiplayer.dll` and `xinput1_3.dll` are in the game's `Binaries` folder,
+  and that your antivirus has not removed them.
+- **Anything else:** open an [issue](../../issues) and attach `%APPDATA%\MMultiplayer\me-multiplayer.log` (paste that path
+  in the Windows Explorer address bar). Copy the file before you start the game again: each start writes a new one.
+
+## Uninstall
+
+1. Delete from the game's folder:
+   - `Binaries\xinput1_3.dll`, `MEMultiplayer.dll`, `MedgeNetClient.dll` and `MedgeNetClient.ini`
+   - `TdGame\CookedPC\MEMultiplayer.u`
+   - `TdGame\CookedPC\Multiplayer` (the whole folder)
+   - `TdGame\Localization\<language>\TdMultiplayer.<language>`
+2. On Steam, verify the game's files (right click the game > Properties > Installed Files > Verify).
+3. If you want, delete `%APPDATA%\MMultiplayer` (your settings).
+
+## Credits
+
+- [MedgeNet](https://github.com/softsoundd/MedgeNet) (accounts and online services) and SofTimer (the race's timing):
+  softsoundd.
+- [mmultiplayer](https://github.com/softsoundd/mmultiplayer), the mod this one grew from: btbd, Toyro98, softsoundd and
+  its contributors.
+- MEModKit and research on the game's network code: corny.
+- Some 3rd person parkour animations: HITS (Hole in the Sleeve Game Studios), used with their permission.
+- Third party audio: [THIRD_PARTY_AUDIO.txt](THIRD_PARTY_AUDIO.txt). Software licenses:
+  [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+
+A free fan project, not affiliated with or endorsed by Electronic Arts or DICE. Mirror's Edge, Mirror's Edge Catalyst and
+their content belong to Electronic Arts. You need your own copy of the game.
