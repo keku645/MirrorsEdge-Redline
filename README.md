@@ -91,7 +91,13 @@ The owner of the lobby can change the rules of each mode: goals, times, damage, 
 In the main menu, under **MULTIPLAYER**, choose **SEARCH LOBBY**. Join a lobby or create your own. When everybody is
 ready, the match starts.
 
-Everybody in a lobby needs the same version of the mod. When a new one comes out, update before you play.
+Everybody in a lobby needs the same version of the mod.
+
+## Updates
+
+From 1.0.1 on, the mod updates itself. When you open the lobbies it asks this page for a newer version, downloads only the
+files that changed and tells you when to restart the game. Nothing about you is sent. To turn it off, make an empty file
+named `MEMultiplayer.noupdate` in the game's `Binaries` folder.
 
 ## Good to know
 
@@ -114,6 +120,7 @@ Everybody in a lobby needs the same version of the mod. When a new one comes out
    - `Binaries\xinput1_3.dll`, `MEMultiplayer.dll`, `MedgeNetClient.dll` and `MedgeNetClient.ini`
    - `TdGame\CookedPC\MEMultiplayer.u`
    - `TdGame\CookedPC\Multiplayer` (the whole folder)
+   - `RedlineUpdate` (the whole folder, if it is there)
    - `TdGame\Localization\<language>\TdMultiplayer.<language>`
 2. On Steam, verify the game's files (right click the game > Properties > Installed Files > Verify).
 3. If you want, delete `%APPDATA%\MMultiplayer` (your settings).
