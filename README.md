@@ -5,7 +5,7 @@
 Online multiplayer for **Mirror's Edge** (PC, 2009), inside the game's own menus. Create a lobby or join one, up to 16
 players, and play.
 
-**[Download the latest version](../../releases/latest)**
+**[Download](#install)** · [What is new](../../releases/latest)
 
 <p align="center"><img src="docs/race.jpg" alt="A race: another runner ahead as a red silhouette, the runners' progress on the left and the time on the right"></p>
 
@@ -81,10 +81,11 @@ The owner of the lobby can change the rules of each mode: goals, times, damage, 
 ## Install
 
 1. Close the game.
-2. Download the `.7z` file from [Releases](../../releases/latest) and open it with [7-Zip](https://www.7-zip.org/).
+2. [Download the mod](../../releases/download/v1.0.1/MirrorsEdge_Redline_1.0.1.7z) (364 MB) and open the file with
+   [7-Zip](https://www.7-zip.org/).
 3. Copy the folders `Binaries` and `TdGame` into the game's folder, the one that already has a `Binaries` and a `TdGame`
    (on Steam: right click the game > Manage > Browse local files). If Windows asks, say yes.
-4. Start the game as always.
+4. Start the game as always. The first time you open the lobbies it brings itself up to date: restart it when it says so.
 
 ## Play
 
