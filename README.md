@@ -5,7 +5,7 @@
 Online multiplayer for **Mirror's Edge** (PC, 2009), inside the game's own menus. Create a lobby or join one, up to 16
 players, and play.
 
-**[Download](#install)** · [What is new](../../releases/latest) · [Discord](https://discord.gg/4FQGjGNJaS)
+**[Download](#install)** · [What is new](../../releases/latest) · [Discord](https://discord.gg/CKKXqGeU62)
 
 <p align="center"><img src="docs/race.jpg" alt="A race: another runner ahead as a red silhouette, the runners' progress on the left and the time on the right"></p>
 
@@ -21,8 +21,9 @@ Races are run on the campaign's own chapters.
 Runners against cops, one round for each bag. The runners pick up the bag, pass it to each other and take it to the stash
 point, where a helicopter waits for them, but not for long. The cops have one weapon each, and have to stop whoever carries
 the bag and search it. If you fall, your team mates have ten seconds to lift you; if nobody does, you watch your team until
-the next bag. A bag delivered or searched is a point for the team, and so is leaving the other team with nobody standing. The
-first team to the goal wins. If the time runs out, the team ahead wins; if they are tied, the next bag decides.
+the next bag, or the other team once nobody is left in yours. Only a bag delivered or searched is a point: if a whole team
+falls, the other one still has to do it. The first team to the goal wins. If the time runs out, the team ahead wins; if they
+are tied, the next bag decides.
 
 ### Conquest
 Runners against cops. Stand in a point to capture it, the faster the more of you there are. Each team starts with its
@@ -92,7 +93,8 @@ The owner of the lobby can change the rules of each mode: goals, times, damage, 
 ## Play
 
 In the main menu, under **MULTIPLAYER**, choose **SEARCH LOBBY**. Join a lobby or create your own. When everybody is
-ready, the match starts.
+ready, the match starts. Looking for people? In the lobby you create, **POST TO DISCORD** tells it to the ones who are looking for
+a match.
 
 Everybody in a lobby needs the same version of the mod.
 
@@ -125,7 +127,7 @@ always.
   itself.
 - **"The multiplayer could not start":** another mod is in the way, or your game is not the Steam, EA App or GOG one. Take the
   other mods out one by one.
-- **Anything else:** ask on [Discord](https://discord.gg/4FQGjGNJaS) or open an [issue](../../issues), and attach
+- **Anything else:** ask on [Discord](https://discord.gg/CKKXqGeU62) or open an [issue](../../issues), and attach
   `%APPDATA%\MMultiplayer\me-multiplayer.log` (paste that path in the Windows Explorer address bar). If you have started the
   game again since then, attach `me-multiplayer.1.log` too: the last three sessions are kept. Do not post the files of the
   `dumps` folder in public: they hold part of the game's memory.
