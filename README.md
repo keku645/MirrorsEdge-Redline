@@ -5,7 +5,7 @@
 Online multiplayer for **Mirror's Edge** (PC, 2009), inside the game's own menus. Create a lobby or join one, up to 16
 players, and play.
 
-**[Download](#install)** · [What is new](../../releases/latest)
+**[Download](#install)** · [What is new](../../releases/latest) · [Discord](https://discord.gg/4FQGjGNJaS)
 
 <p align="center"><img src="docs/race.jpg" alt="A race: another runner ahead as a red silhouette, the runners' progress on the left and the time on the right"></p>
 
@@ -18,10 +18,11 @@ Races are run on the campaign's own chapters.
 ## Game modes
 
 ### Pursuit
-Runners against cops. The runners pick up the bag, pass it to each other and take it to the stash point, where a helicopter
-waits for them, but not for long. The cops, better armed, have to stop whoever carries the bag and search it. Each bag
-delivered or searched is a point for the team, and the first team to the goal wins. If the time runs out, the team ahead
-wins; if they are tied, the next bag decides.
+Runners against cops, one round for each bag. The runners pick up the bag, pass it to each other and take it to the stash
+point, where a helicopter waits for them, but not for long. The cops have one weapon each, and have to stop whoever carries
+the bag and search it. If you fall, your team mates have ten seconds to lift you; if nobody does, you watch your team until
+the next bag. A bag delivered or searched is a point for the team, and so is leaving the other team with nobody standing. The
+first team to the goal wins. If the time runs out, the team ahead wins; if they are tied, the next bag decides.
 
 ### Conquest
 Runners against cops. Stand in a point to capture it, the faster the more of you there are. Each team starts with its
@@ -61,7 +62,8 @@ The owner of the lobby can change the rules of each mode: goals, times, damage, 
   by playing, and Faith can change her clothes.
 - Takedowns, disarms, and team mates you can revive.
 - Levels, ribbons, badges and a profile with your statistics.
-- A waiting room with chat, map rotation, passwords and admins, and a spectator mode with first person, third person and
+- Chat in the lobbies, in the matches and in the races.
+- A waiting room with map rotation, passwords and admins, and a spectator mode with first person, third person and
   free cameras.
 - No ports to open. If the host leaves, the match goes on with another one.
 - 10 languages: English, Spanish, French, German, Italian, Portuguese, Polish, Czech, Hungarian and Russian.
@@ -100,11 +102,18 @@ From 1.0.1 on, the mod updates itself. When you open the lobbies it asks this pa
 files that changed and tells you when to restart the game. Nothing about you is sent. To turn it off, make an empty file
 named `MEMultiplayer.noupdate` in the game's `Binaries` folder.
 
+## Changed files
+
+To play online, the mod's characters, weapons and modes have to be its own. The game looks at them in the main menu, and if one
+was changed, a window says which one: **REPAIR** downloads the right one, and it is in its place the next time you start the
+game. The lobby server is only told which of those files are not the mod's. Maps are not checked, and you can mod the campaign as
+always.
+
 ## Good to know
 
 - **MedgeNet launcher:** do not open it at the same time. This mod already includes what it needs from it.
-- **Mirror's Edge Tweaks:** they work together. Leave its "Skip Online Check" setting off: with it on, the game never
-  connects.
+- **Mirror's Edge Tweaks:** they work together. Use version 5.0.0 or newer, and leave its "Skip Online Check" setting off:
+  with it on, the game never connects.
 - **Console commands and cheats** do not work in multiplayer. If you used commands that change the game before opening the
   lobbies, restart the game to play online.
 
@@ -112,8 +121,14 @@ named `MEMultiplayer.noupdate` in the game's `Binaries` folder.
 
 - **No SEARCH LOBBY in the menu:** check that `MEMultiplayer.dll` and `xinput1_3.dll` are in the game's `Binaries` folder,
   and that your antivirus has not removed them.
-- **Anything else:** open an [issue](../../issues) and attach `%APPDATA%\MMultiplayer\me-multiplayer.log` (paste that path
-  in the Windows Explorer address bar). Copy the file before you start the game again: each start writes a new one.
+- **"Server offline":** the multiplayer server is stopped, for maintenance most of the times. The game goes on trying by
+  itself.
+- **"The multiplayer could not start":** another mod is in the way, or your game is not the Steam, EA App or GOG one. Take the
+  other mods out one by one.
+- **Anything else:** ask on [Discord](https://discord.gg/4FQGjGNJaS) or open an [issue](../../issues), and attach
+  `%APPDATA%\MMultiplayer\me-multiplayer.log` (paste that path in the Windows Explorer address bar). If you have started the
+  game again since then, attach `me-multiplayer.1.log` too: the last three sessions are kept. Do not post the files of the
+  `dumps` folder in public: they hold part of the game's memory.
 
 ## Uninstall
 
