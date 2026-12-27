@@ -94,7 +94,10 @@ The owner of the lobby can change the rules of each mode: goals, times, damage, 
 
 In the main menu, under **MULTIPLAYER**, choose **SEARCH LOBBY**. Join a lobby or create your own. When everybody is
 ready, the match starts. Looking for people? In the lobby you create, **POST TO DISCORD** tells it to the ones who are looking for
-a match.
+a match, with a **JOIN** button that takes them straight in.
+
+The menus work with a controller too: the directional pad goes from button to button, A presses them and B goes back. To write a
+name, a password or in the chat you need the keyboard.
 
 Everybody in a lobby needs the same version of the mod.
 
@@ -103,6 +106,19 @@ Everybody in a lobby needs the same version of the mod.
 From 1.0.1 on, the mod updates itself. When you open the lobbies it asks this page for a newer version, downloads only the
 files that changed and tells you when to restart the game. Nothing about you is sent. To turn it off, make an empty file
 named `MEMultiplayer.noupdate` in the game's `Binaries` folder.
+
+## Discord
+
+While you are in a lobby, your own Discord shows it in your profile: the mode and the map, your level, how many players there are
+and a **Join** button. You can also invite people from any chat. In a lobby with a password, or a hidden one, only who you invite or
+let in can join.
+
+Join takes you to the lobby, also with the game closed: for that, the mod writes down in Windows how to open the game. With the game
+at its main menu and Discord open, the game tells the lobby server the number of your Discord account, only for it to know that it was
+you who pressed JOIN. It is not kept.
+
+To turn all this off, use Discord's own setting for your activity, or put `"Discord": {"Activity": false}` in
+`%APPDATA%\MMultiplayer\mmultiplayer-settings.json`.
 
 ## Changed files
 
@@ -142,6 +158,8 @@ always.
    - `TdGame\Localization\<language>\TdMultiplayer.<language>`
 2. On Steam, verify the game's files (right click the game > Properties > Installed Files > Verify).
 3. If you want, delete `%APPDATA%\MMultiplayer` (your settings).
+4. If you want, delete how Discord opens the game. In the Windows command prompt:
+   `reg delete "HKCU\Software\Classes\discord-1586641520042446880" /f`
 
 ## Credits
 
